@@ -15,7 +15,7 @@ Primary Category - The Category a person is most engaged
 Engagement Score - Number which idencitates roughly how many social activities a person particaptyed in per day
 Engagement Range - A Range to classifer a person into a engagement portion 
 
-Techincally Terms 
+Techincal Terms 
 
 Flask - Python Library used for Website Routing 
 MongoDB - Database to store backend data (unused in the current state) 
