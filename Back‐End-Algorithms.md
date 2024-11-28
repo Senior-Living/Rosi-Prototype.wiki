@@ -1,15 +1,23 @@
-## How the dominant sub categories are selected 
+### How the Dominant Subcategories Are Selected
 
-For each subcateoiry, the activities are normalized (Once a month -> 12/365) and subbed. In-additon, each subcateorgy is given a multiple determined by how socially engaging it is. IE. Voltuneeting is given a 1.0 multipoer (Very engaging) and Testing People is given a multipler of 0.2 (Not very engaging). 
+For each subcategory, the activities are normalized (e.g., once a month = 12/365) and then summed. Additionally, each subcategory is given a multiplier based on its social engagement level:
+- **Volunteering** is assigned a multiplier of **1.0** (highly engaging).
+- **Testing People** is assigned a multiplier of **0.2** (low engagement).
 
+---
 
-#How the primary sub caegoty is selected 
+### How the Primary Subcategory Is Selected
 
--Just Select the Sub catoegiry with the highest value 
+The primary subcategory is selected by identifying the one with the highest value after applying normalization and the engagement multiplier.
 
-# How the current engagement range is caluated 
+---
 
-engagement range is calcuated by summing up all subcategory scores. Depending on the vlaue, it will placed in range.
+### How the Current Engagement Range Is Calculated
 
-#What do the engagement ranges mean 
+The engagement range is calculated by summing the scores of all subcategories. Based on the total score, it will be placed into a specific engagement range.
 
+---
+
+### What Do the Engagement Ranges Mean?
+
+(Here you can elaborate on what different engagement ranges indicate, such as "Low Engagement," "Medium Engagement," and "High Engagement," depending on how the scores fall within the range.)
