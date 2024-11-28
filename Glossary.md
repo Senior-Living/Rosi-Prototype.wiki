@@ -1,4 +1,4 @@
-#Terms 
+# Terms
 
 **Activity**: The name of a specific task or pastime (e.g., Painting, Crafting, etc.).  
 **Sub-Category**: A shared label for multiple related activities (e.g., Brunch and Birthday Meals are both under *Social Eating*).  
