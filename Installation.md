@@ -43,9 +43,9 @@ Follow these steps to install the necessary software and run the application.
 
 ---
 
-## 4. **Run the Application**
+## 4. **Install Requirements**
 
-- To run the application, use one of these commands:
+- To n, use one of these commands:
 
     ```bash
     python app.py
@@ -56,7 +56,23 @@ Follow these steps to install the necessary software and run the application.
     ```bash
     python3 app.py
     ```
-## 5. **Go to Application**
+
+## 5. **Run the Application**
+
+- To install dependencies , use one of these commands:
+
+    ```bash
+    pip install -r requirements.txt
+
+    ```
+
+    or
+
+    ```bash
+    pip3 install -r requirements.txt
+
+    ```
+## 6. **Go to Application**
 
 - Go to your web browser of choice and go to http://127.0.0.1:5000 / http://localhost:5000 
 
