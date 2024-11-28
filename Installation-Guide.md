@@ -56,3 +56,7 @@ Follow these steps to install the necessary software and run the application.
     ```bash
     python3 app.py
     ```
+## 5. **Go to Application**
+
+- Go to your web browser of choice and go to http://127.0.0.1:5000 / http://localhost:5000 
+
