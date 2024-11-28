@@ -25,3 +25,8 @@ Sample Output -
 Step 3. Find Primary Subcategory 
 
 Goal: Get the primary subcategory 
+Purpose: Unused in the current Build 
+
+Call:
+    primarySubCategories, primarySubCategoriesFreq = findPrimarySubCategories(freqPerSubCategories)
+
