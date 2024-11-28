@@ -25,3 +25,15 @@ Mildy Engaged -
 Moderately Engaged - 
 Highly Engaged - 
 Very Highly Engaged - 
+
+### How Do the Ranges Affect Which Subcategories Are Provided?
+
+The values are hardcoded and expertly selected, determining which subcategories are displayed based on the calculated engagement range.
+
+---
+
+### Where Do the Activities Associated with the Subcategory Come From?
+
+The activities are currently sourced from the `Activities.json` file. Editing this file will modify the activities associated with each subcategory, potentially changing what is prescribed.
+
+
