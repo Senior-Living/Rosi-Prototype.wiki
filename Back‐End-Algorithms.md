@@ -20,4 +20,8 @@ The engagement range is calculated by summing the scores of all subcategories. B
 
 ### What Do the Engagement Ranges Mean?
 
-(Here you can elaborate on what different engagement ranges indicate, such as "Low Engagement," "Medium Engagement," and "High Engagement," depending on how the scores fall within the range.)
+Not Engaged - 
+Mildy Engaged - 
+Moderately Engaged - 
+Highly Engaged - 
+Very Highly Engaged - 
