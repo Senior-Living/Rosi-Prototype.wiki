@@ -56,9 +56,10 @@ This step is **not used** in the current build.
 Frequency per sub categories[['Meeting People', 0.008767123287671234], ['Outdoor Hobbies', 0.007671232876712329], ['Social Dining', 0.006575342465753424], ['Browsing Online', 0.004383561643835617], ['Phone Calls', 0.004383561643835617], ['Texting People', 0.004383561643835617], ['Indoor Hobbies', 0.0027397260273972603]]
 
 **Sample Output**:  
+
 Primary SubCategories: Meeting People
+
 Primary SubCategories Frequency: 0.008767123287671234
----
 
 ## **Step 4: Determine Current Engagement Range**
 
@@ -78,10 +79,13 @@ Frequency per sub categories[['Meeting People', 0.008767123287671234], ['Outdoor
 All social class desires['No', 'Yes', 'No', 'Yes', 'No', 'No', 'No', 'No', 'No', 'No', 'No']
 
 **Sample Output**:  
+
 Engagement Score: 0.0389041095890411
+
 Engagement Range: Not Engaged
+
 Sub Categories: [('Meeting People', 'Once a Month'), ('Outdoor Hobbies', 'Twice a Month'), ('Indoor Hobbies', 'Once a Week')]
----
+
 
 ## **Step 5: Map Subcategories to Activities**
 
