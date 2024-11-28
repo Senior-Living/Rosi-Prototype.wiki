@@ -4,7 +4,7 @@ Welcome to the Rosi-Prototype wiki!
 ## Navigation
 
 - [**Activity Matching Algorithms**](https://github.com/Senior-Living/Rosi-Prototype/wiki/Activity-Matching-Algorithms)
-- [**Backend Algorithms**](#how-the-primary-subcategory-is-selected)
+- [**Backend Algorithms**](https://github.com/Senior-Living/Rosi-Prototype/wiki/Back-End-Algorithms)
 - [**Glossary**](https://github.com/Senior-Living/Rosi-Prototype/wiki/Glossary)
-- [**Installation**](#what-do-the-engagement-ranges-mean)
+- [**Installation**](https://github.com/Senior-Living/Rosi-Prototype/wiki/Installation)
 
