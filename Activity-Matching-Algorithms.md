@@ -1,32 +1,85 @@
-1. Only the details specified from the Social Classifer questions are factored into the result. 
-2. By default, all activities are "Never" and the user desires to partipcate in all activities
+# Steps to Process Activities and Engagement
 
-Step 1. Determine Active Sub-Categories 
+## **Step 1: Determine Active Sub-Categories**
 
-Goal: The purpose of this step is to remove non-active domains which should be ignored for input. 
+**Goal**:  
+Filter out non-active domains to focus only on relevant subcategories for input.
 
-Step Call
-activeSubCategories,allActivitiesInActiveSubCategories  = determineActiveSubcategories(allActivitiesInSubCategories)
+**Function Call**:  
+`activeSubCategories, allActivitiesInActiveSubCategories = determineActiveSubcategories(allActivitiesInSubCategories)`
 
-Sample Input - 
-Sample Output - 
+**Sample Input**:  
+_Provide sample input here_
 
-Step 2. Determine Active Sub-Categories 
+**Sample Output**:  
+_Provide sample output here_
 
-Step Call
+---
 
-freqPerSubCategories = countActivitiesPerSubCategories(allActivitiesInActiveSubCategories, activeSubCategories)
+## **Step 2: Count Activities Per Sub-Category**
 
-Goal: For each subcatoegory, normalized the data (ig, convert once a month to 12/365 per year) and apply the score multipler per category 
-Sample Input - 
-Sample Output - 
+**Goal**:  
+For each subcategory, normalize the data (e.g., convert "once a month" to `12/365` per year) and apply the score multiplier per category.
 
+**Function Call**:  
+`freqPerSubCategories = countActivitiesPerSubCategories(allActivitiesInActiveSubCategories, activeSubCategories)`
 
-Step 3. Find Primary Subcategory 
+**Sample Input**:  
+_Provide sample input here_
 
-Goal: Get the primary subcategory 
-Purpose: Unused in the current Build 
+**Sample Output**:  
+_Provide sample output here_
 
-Call:
-    primarySubCategories, primarySubCategoriesFreq = findPrimarySubCategories(freqPerSubCategories)
+---
 
+## **Step 3: Find Primary Sub-Category**
+
+**Goal**:  
+Identify the primary subcategory based on activity frequency.  
+
+**Purpose**:  
+This step is **not used** in the current build.
+
+**Function Call**:  
+`primarySubCategories, primarySubCategoriesFreq = findPrimarySubCategories(freqPerSubCategories)`
+
+**Sample Input**:  
+_Provide sample input here_
+
+**Sample Output**:  
+_Provide sample output here_
+
+---
+
+## **Step 4: Determine Current Engagement Range**
+
+**Goal**:  
+Evaluate how social a person is and identify the subcategories and frequencies to prescribe.
+
+**Purpose**:  
+Generate the required subcategories and frequencies for output.
+
+**Function Call**:  
+`engagementScore, engagementRange, subCategories = determineCurrentEngagementRange(freqPerSubCategories, allSocClasDesires)`
+
+**Sample Input**:  
+_Provide sample input here_
+
+**Sample Output**:  
+_Provide sample output here_
+
+---
+
+## **Step 5: Map Subcategories to Activities**
+
+**Goal**:  
+Using the backend, retrieve all activities associated with the selected subcategories.
+
+**Function Call**:  
+`subCategoriesWActivities = getSubCategoriesActivities(subCategories)`
+
+**Sample Input**:  
+_Provide sample input here_
+
+**Sample Output**:  
+_Provide sample output here_
