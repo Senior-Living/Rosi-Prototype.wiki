@@ -1,3 +1,22 @@
-n/a
+File Structure 
 
-How to add, modify / remove stuff 
+Static/Images 
+
+- Images, must be in the Static folder for Flask
+
+storageFiles 
+
+-activities.json has the activities (used)
+
+ActivityNumber - Primary Key, unused
+Activity - Human English used to explain the activity 
+Category - Social or Solitary (unused)
+Sub Category - One of the 11 categories for activities 
+
+-users.json is unused 
+
+Templates 
+- Has the HTML Front end Files
+
+addActivity.html
+- Not Updated
