@@ -40,3 +40,6 @@ app.py
 algo.py
 
 - Has Backend Algos which provide the 5 Step Process for getting the sub categories / freq for the next steps. 
+
+Requirements.txt
+- Has the list of packages which need to be install prior to running i an environment
