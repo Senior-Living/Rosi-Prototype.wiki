@@ -31,3 +31,12 @@ selectActivities.html
 
 endPrescriptionPage.html
 - Has the final prescription listed 
+
+
+app.py 
+
+- Has Routing Functions 
+
+algo.py
+
+- Has Backend Algos which provide the 5 Step Process for getting the sub categories / freq for the next steps. 
