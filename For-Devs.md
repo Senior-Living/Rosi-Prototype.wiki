@@ -1,171 +1,148 @@
-# How-To Guide for Managing Pages and Questions
+# How-To Guide for Managing Pages, Questions, and Activities
+
+This guide provides step-by-step instructions for modifying your project, including adding and deleting pages, questions, and activities. 
+
+---
 
 ## Adding a New Page
 
-1. **Route**: Add a new route in `app.py`:
+### Steps:
+1. **Define the Route in `app.py`**:
     ```python
     @app.route('/desiredURL')
     def page_name():
         return render_template('desiredPage.html')
     ```
-    - Replace `/desiredURL` with the desired URL.
-    - Replace `desiredPage.html` with the name of the desired HTML page.
+    - Replace `/desiredURL` with the new URL (e.g., `/about`).
+    - Replace `desiredPage.html` with the name of the corresponding HTML file.
+    - Replace `page_name` with the function name that matches your page's purpose.
+
+2. **Create the HTML File**:
+   - Place the new HTML file (e.g., `desiredPage.html`) in your `templates` directory.
 
 ---
 
 ## Deleting a Question
 
-### Frontend:
-1. Open `Questionnaire.py` and search for the question using Control/Command + F.
-2. Delete the prompt and response portion for the question.
-
-### Backend:
-1. Identify the `name` value of the question in the HTML. Example:
+### **Frontend**:
+1. Open `Questionnaire.py` or `questionnaire.html`.
+2. Use **Control/Command + F** to locate the question you want to delete.
+3. Remove the prompt and associated response HTML. Example:
     ```html
     <div class="form-group">
-        <label class="section-title" for="activityPreference">11. What is your activity location preference?</label>
-        <select id="activityPreference" name="activityPreference" required>
+        <label for="activityPreference">11. What is your activity location preference?</label>
+        <select id="activityPreference" name="activityPreference">
             <option value="online">Online</option>
             <option value="in-person">In-person</option>
             <option value="noPreference">No preference</option>
         </select>
     </div>
     ```
-    - The `name` value here is `"activityPreference"`.
 
-2. Search for `"activityPreference"` in `app.py` and remove any related logic:
+### **Backend**:
+1. Identify the `name` value of the question (e.g., `activityPreference`) in the HTML.
+2. Search for this value in `app.py`:
     ```python
     activity_preferences = request.form.getlist('activityPreference')
     ```
+3. Remove all backend logic related to this value.
 
 ---
 
 ## Adding a New Question (Demographic)
 
-### Frontend:
-1. Find a similar question in the HTML and copy-paste it into the desired location:
+### **Frontend**:
+1. Locate a similar question in `questionnaire.html` and copy-paste it.
+2. Modify attributes like:
+    - `id`
+    - `name`
+    - Response values (`<option>` or `<input>` values).
+3. Example:
     ```html
     <div class="form-group">
-        <label class="section-title" for="activityPreference">11. What is your activity location preference?</label>
-        <select id="activityPreference" name="activityPreference" required>
-            <option value="online">Online</option>
-            <option value="in-person">In-person</option>
-            <option value="noPreference">No preference</option>
+        <label for="newQuestion">12. What is your preferred time of day for activities?</label>
+        <select id="newQuestion" name="newQuestion">
+            <option value="morning">Morning</option>
+            <option value="afternoon">Afternoon</option>
+            <option value="evening">Evening</option>
         </select>
     </div>
     ```
-2. Update the `for`, `name`, `id`, and `value` attributes.
-3. Modify the question prompt and response options.
 
-### Backend:
-1. Add a line in `app.py` to handle the new question:
+### **Backend**:
+1. Add logic in `app.py` to handle the new question:
     ```python
-    activity_preferences = request.form.getlist('activityPreference')
+    preferred_time = request.form.get('newQuestion')
     ```
-2. Ensure the `name` value in the HTML matches the one used in the backend.
+2. Ensure the `name` in the HTML matches the backend key (`newQuestion`).
 
 ---
 
 ## Adding a New Question (Social Classifier)
 
-### Frontend:
-1. Copy and paste an existing social classifier question from `questionnaire.html`.
-2. Update the prompt, `value`, answers, and other relevant attributes.
+### **Frontend**:
+1. Copy an existing social classifier question in `questionnaire.html`:
+    ```html
+    <div class="form-group">
+        <label for="socClas11aEssential">11a. How essential is this activity?</label>
+        <input type="text" id="socClas11aEssential" name="socClas11aEssential">
+    </div>
+    ```
+2. Modify the prompt, `id`, `name`, and input values as needed.
 
-### Backend:
-1. Add a new variable to capture the question's value:
+### **Backend**:
+1. Capture the value in `app.py`:
     ```python
     socClas11aEssential = request.form.get('socClas11aEssential')
-    ```
-    Add a print statement for debugging:
-    ```python
     print(f"11a. Essential: {socClas11aEssential or 'Not provided'}")
     ```
-
-2. Include the new variable in the `allSocClasDesires` list:
+2. Add this value to `allSocClasDesires`:
     ```python
     allSocClasDesires = [
         socClas1aEatWOthers,
         socClas2aHobbiesInside,
-        socClas3aHobbiesOutside,
-        socClas4aTV,
-        socClas5aBrowsing,
-        socClas6aTalkPhone,
-        socClas7aMoreMeetFFA,
-        socClas8aGroupConvo,
-        socClas9aText,
-        socClas10aVolunteer,
+        # Other questions...
         socClas11aEssential,
     ]
     ```
-
-3. Add variables for related activities in the backend:
-    ```python
-    socialActivity4news = request.form.get('news')
-    socialActivity4tvShows = request.form.get('tvShows')
-    socialActivity4documentaries = request.form.get('documentaries')
-    socialActivity4movies = request.form.get('movies')
-    socialActivity4sports = request.form.get('sports')
-    socialActivity4youTubeVideos = request.form.get('youTubeVideos')
-
-    socialActivities4 = [
-        socialActivity4news,
-        socialActivity4tvShows,
-        socialActivity4documentaries,
-        socialActivity4movies,
-        socialActivity4sports,
-        socialActivity4youTubeVideos,
-    ]
-
-    print("Question 4")
-    print(f"  News: {socialActivity4news}")
-    print(f"  TV Shows: {socialActivity4tvShows}")
-    print(f"  Documentaries: {socialActivity4documentaries}")
-    print(f"  Movies: {socialActivity4movies}")
-    print(f"  Sports: {socialActivity4sports}")
-    print(f"  YouTube Videos: {socialActivity4youTubeVideos}")
-    ```
-
-4. Update `algo.py`:
-    - Add the new category to `SubCategoriesMap` (twice):
-        ```python
-        SubCategoriesMap = [
-            "Social Dining",
-            "Indoor Hobbies",
-            "Outdoor Hobbies",
-            "Watching TV",
-            "Browsing Online",
-            "Phone Calls",
-            "Meeting People",
-            "Group Conversations",
-            "Texting People",
-            "Volunteering",
-            "Essential Activities",
-        ]
-        ```
-
-    - Add a normalized score in `def countActivitiesPerSubCategories`:
-        ```python
-        subCatNormalizedScore = {
-            "Social Dining": 0.6,
-            "Indoor Hobbies": 0.5,
-            "Outdoor Hobbies": 0.7,
-            "Watching TV": 0,
-            "Browsing Online": 0.1,
-            "Phone Calls": 0.4,
-            "Meeting People": 0.8,
-            "Group Conversations": 0.9,
-            "Texting People": 0.2,
-            "Volunteering": 1,
-            "Essential Activities": 0.3,
-        }
-        ```
-
-    - Update `def determineCurrentEngagementRange`:
-        ```python
-        socClas11aEssential = allSocClasDesires[10]
-        ```
+3. Update related variables in `algo.py`:
+    - **SubCategoriesMap** (add "Essential Activities" twice):
+      ```python
+      SubCategoriesMap = [
+          "Social Dining",
+          # Other categories...
+          "Essential Activities",
+      ]
+      ```
+    - **Normalized Scores** in `countActivitiesPerSubCategories`:
+      ```python
+      subCatNormalizedScore = {
+          # Other categories...
+          "Essential Activities": 0.3,
+      }
+      ```
+    - **Add to Engagement Logic**:
+      ```python
+      socClas11aEssential = allSocClasDesires[10]
+      ```
 
 ---
 
-This markdown provides clear, structured instructions for managing pages, questions, and backend logic in the project.
+## Adding a New Activity
+
+### **Steps**:
+1. Open `activities.json`.
+2. Add a new entry with these keys:
+   - `"Activity Number"`: Unique identifier (e.g., `"A11"`).
+   - `"Activity"`: Name of the activity (e.g., `"Knitting or Crocheting"`).
+   - `"Category"`: Either `"Social"` or `"Solitary"`.
+   - `"Sub-Category"`: One of the predefined subcategories (e.g., `"Indoor Hobbies"`).
+
+### **Example**:
+```json
+{
+    "Activity Number": "A11",
+    "Activity": "Yoga",
+    "Category": "Solitary",
+    "Sub-Category": "Indoor Hobbies"
+}
