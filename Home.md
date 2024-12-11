@@ -1,5 +1,8 @@
 Welcome to the Rosi-Prototype wiki!
-#What is Rosi?
+
+## What is Rosi?
+
+A Social Prescription application that connects the elderly with community activities and support to combat loneliness.
 
 ## Navigation
 
