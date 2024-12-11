@@ -9,3 +9,8 @@ Having multiple Python files offers the following benefits:
 
 - **For simplicity**: Keeping one file for routing and another for backend algorithms helps organize the code and makes it easier to manage and maintain.
 - **Separation of concerns**: It separates the logic for routing (handling requests) from the core algorithms (performing tasks), making the codebase cleaner and more modular.
+
+More complex technologies like React, Tailwind, and Node.js aren't used for the following reasons:
+
+- **Simplicity**: Using simpler technologies makes the project easier to manage and maintain, especially for developers with less experience or for smaller teams.
+- **Non-technical people can work with it**: By sticking with simpler tools, the project becomes more accessible to non-technical people. They can easily understand and contribute to the project without needing to learn complex frameworks or tools.
