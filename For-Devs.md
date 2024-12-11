@@ -62,5 +62,18 @@ To add a new page, follow these steps:
 2. Ensure the backend captures the value from the frontend by matching the `name` attribute in the HTML form.
 
 
+How to add a new Question (Social Classifier) 
 
+Front-end : Copy and Paste from another Social Classifier Question, change the prompt, value, answers, etc. from questionnaire.html
+
+Backend :
+
+1. Get the value of the "a" section 
+    socClas11aEssential = request.form.get('socClas11aEssential')  
+
+and add a print statement 
+    print(f"11a. Essential: {socClas11aEssential or 'Not provided'}")
+
+
+2. 
 
