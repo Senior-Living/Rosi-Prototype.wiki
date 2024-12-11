@@ -1,44 +1,37 @@
+## File Structure
 
-Static/Images 
+### Static/Images
+- Images must be stored in the **Static** folder for Flask.
 
-- Images, must be in the Static folder for Flask
+### storageFiles
+- **activities.json**: Contains the list of activities (currently used).
+  - `ActivityNumber`: Primary Key (currently unused).
+  - `Activity`: Describes the activity in human-readable language.
+  - `Category`: Indicates if the activity is Social or Solitary (currently unused).
+  - `Sub Category`: One of the 11 predefined categories for activities.
 
-storageFiles 
+- **users.json**: Currently unused.
 
--activities.json has the activities (used)
+### Templates
+Contains the HTML front-end files:
 
-ActivityNumber - Primary Key, unused
-Activity - Human English used to explain the activity 
-Category - Social or Solitary (unused)
-Sub Category - One of the 11 categories for activities 
+- **addActivity.html**: Not updated or functional.
+- **questionnaire.html**: 
+  - Displayed after the user selects that they want a prescription.
+  - Contains the user demographic questionnaire and the social questionnaire.
+  
+- **selectActivities.html**: 
+  - Routed here after the user has filled out the questionnaire.
+  - Allows the user to select activities from available options.
 
--users.json is unused 
+- **endPrescriptionPage.html**: 
+  - Displays the final prescription with selected activities.
 
-Templates 
-- Has the HTML Front end Files
+### app.py
+- Contains the routing functions for the application.
 
-addActivity.html
-- Not Updated / Functional
+### algo.py
+- Contains the backend algorithms, implementing the 5-step process for determining subcategories and frequency for the next steps.
 
-questionnaire.html 
-- Selected after user selected that they want a prescription 
-- Has the user demographic questionnaire and the social questionnaire 
-
-selectActivities.html
-- routed here after user has filled out the questionnaire.html
-- User gets to select their activities from the given options 
-
-endPrescriptionPage.html
-- Has the final prescription listed 
-
-
-app.py 
-
-- Has Routing Functions 
-
-algo.py
-
-- Has Backend Algos which provide the 5 Step Process for getting the sub categories / freq for the next steps. 
-
-Requirements.txt
-- Has the list of packages which need to be install prior to running i an environment
+### Requirements.txt
+- Lists the packages required to run the application in an environment.
