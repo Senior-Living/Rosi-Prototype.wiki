@@ -10,4 +10,5 @@ Replace /addUser with the url desired
 Replace addUser.html w/ the html page with the desired html page
 
 
-How to replace the 
+How to replace the Questions:
+- Remember, change frontend and change backend 
