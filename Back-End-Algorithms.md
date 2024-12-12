@@ -2,7 +2,7 @@
 
 For each subcategory, the activities are normalized (e.g., once a month = 12/365) and then summed. Additionally, each subcategory is given a multiplier based on its social engagement level:
 - **Volunteering** is assigned a multiplier of **1.0** (highly engaging).
-- **Testing People** is assigned a multiplier of **0.2** (low engagement).
+- **Texting People** is assigned a multiplier of **0.2** (low engagement).
 
 ---
 
