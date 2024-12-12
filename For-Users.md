@@ -16,7 +16,7 @@ For Seniors / Caregivers
 7. Enjoy your Prescription!
 
 For Admins 
-- Next Steps is to add the ability to add activities and make it 100% functional
+- Next Steps is to update the ability to add activities and make it 100% functional
 
 
 
