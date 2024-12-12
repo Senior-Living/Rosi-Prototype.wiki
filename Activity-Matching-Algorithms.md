@@ -16,7 +16,7 @@ All Activities in Subcategories: [ ['never', 'never', 'onceInThreeMonths', 'neve
 
 Active Sub-Categories: ['Social Dining', 'Indoor Hobbies', 'Outdoor Hobbies', 'Browsing Online', 'Phone Calls', 'Meeting People', 'Texting People']
 
-All Activities In Active Sub-Categories: [['never', 'never', 'onceInThreeMonths', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['never', 'never', 'never', 'never', 'never', 'never', '1-3TimesAYear', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['never', 'never', 'never', 'never', 'never', 'never', 'onceInThreeMonths', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['onceInThreeMonths', 'never', 'onceAMonth', 'never', 'never'], ['never', 'never', 'onceInThreeMonths', 'never', 'never'], ['onceInThreeMonths', 'never', 'never', 'never'], ['never', 'twiceInThreeMonths', 'never', 'never']]
+All Activities In Active Sub-Categories: [ ['never', 'never', 'onceInThreeMonths', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['never', 'never', 'never', 'never', 'never', 'never', '1-3TimesAYear', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['never', 'never', 'never', 'never', 'never', 'never', 'onceInThreeMonths', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['onceInThreeMonths', 'never', 'onceAMonth', 'never', 'never'], ['never', 'never', 'onceInThreeMonths', 'never', 'never'], ['onceInThreeMonths', 'never', 'never', 'never'], ['never', 'twiceInThreeMonths', 'never', 'never'] ]
 
 ---
 
@@ -30,13 +30,13 @@ For each subcategory, normalize the data (e.g., convert "once a month" to `12/36
 
 **Sample Input**:  
 
-All Activities In Active Sub-Categories: [['never', 'never', 'onceInThreeMonths', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['never', 'never', 'never', 'never', 'never', 'never', '1-3TimesAYear', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['never', 'never', 'never', 'never', 'never', 'never', 'onceInThreeMonths', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['onceInThreeMonths', 'never', 'onceAMonth', 'never', 'never'], ['never', 'never', 'onceInThreeMonths', 'never', 'never'], ['onceInThreeMonths', 'never', 'never', 'never'], ['never', 'twiceInThreeMonths', 'never', 'never']]
+All Activities In Active Sub-Categories: [ ['never', 'never', 'onceInThreeMonths', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['never', 'never', 'never', 'never', 'never', 'never', '1-3TimesAYear', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['never', 'never', 'never', 'never', 'never', 'never', 'onceInThreeMonths', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never', 'never'], ['onceInThreeMonths', 'never', 'onceAMonth', 'never', 'never'], ['never', 'never', 'onceInThreeMonths', 'never', 'never'], ['onceInThreeMonths', 'never', 'never', 'never'], ['never', 'twiceInThreeMonths', 'never', 'never'] ]
 
 Active Sub-Categories: ['Social Dining', 'Indoor Hobbies', 'Outdoor Hobbies', 'Browsing Online', 'Phone Calls', 'Meeting People', 'Texting People']
 
 **Sample Output**:  
 
-Frequency per sub categories[['Meeting People', 0.008767123287671234], ['Outdoor Hobbies', 0.007671232876712329], ['Social Dining', 0.006575342465753424], ['Browsing Online', 0.004383561643835617], ['Phone Calls', 0.004383561643835617], ['Texting People', 0.004383561643835617], ['Indoor Hobbies', 0.0027397260273972603]]
+Frequency per sub categories[ ['Meeting People', 0.008767123287671234], ['Outdoor Hobbies', 0.007671232876712329], ['Social Dining', 0.006575342465753424], ['Browsing Online', 0.004383561643835617], ['Phone Calls', 0.004383561643835617], ['Texting People', 0.004383561643835617], ['Indoor Hobbies', 0.0027397260273972603] ]
 
 ---
 
@@ -53,7 +53,7 @@ This step is **not used** in the current build.
 
 **Sample Input**:  
 
-Frequency per sub categories[['Meeting People', 0.008767123287671234], ['Outdoor Hobbies', 0.007671232876712329], ['Social Dining', 0.006575342465753424], ['Browsing Online', 0.004383561643835617], ['Phone Calls', 0.004383561643835617], ['Texting People', 0.004383561643835617], ['Indoor Hobbies', 0.0027397260273972603]]
+Frequency per sub categories[ ['Meeting People', 0.008767123287671234], ['Outdoor Hobbies', 0.007671232876712329], ['Social Dining', 0.006575342465753424], ['Browsing Online', 0.004383561643835617], ['Phone Calls', 0.004383561643835617], ['Texting People', 0.004383561643835617], ['Indoor Hobbies', 0.0027397260273972603] ]
 
 **Sample Output**:  
 
@@ -74,7 +74,7 @@ Generate the required subcategories and frequencies for output.
 
 **Sample Input**:  
 
-Frequency per sub categories[['Meeting People', 0.008767123287671234], ['Outdoor Hobbies', 0.007671232876712329], ['Social Dining', 0.006575342465753424], ['Browsing Online', 0.004383561643835617], ['Phone Calls', 0.004383561643835617], ['Texting People', 0.004383561643835617], ['Indoor Hobbies', 0.0027397260273972603]]
+Frequency per sub categories[ ['Meeting People', 0.008767123287671234], ['Outdoor Hobbies', 0.007671232876712329], ['Social Dining', 0.006575342465753424], ['Browsing Online', 0.004383561643835617], ['Phone Calls', 0.004383561643835617], ['Texting People', 0.004383561643835617], ['Indoor Hobbies', 0.0027397260273972603] ]
 
 All social class desires['No', 'Yes', 'No', 'Yes', 'No', 'No', 'No', 'No', 'No', 'No', 'No']
 
