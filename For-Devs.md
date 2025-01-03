@@ -138,6 +138,9 @@ This guide provides step-by-step instructions for modifying your project, includ
    - `"Category"`: Either `"Social"` or `"Solitary"`.
    - `"Sub-Category"`: One of the predefined subcategories (e.g., `"Indoor Hobbies"`).
 
+Adding an extra field at the moment won't affect the program at the current moment
+
+
 ### **Example**:
 ```json
 {
@@ -147,4 +150,3 @@ This guide provides step-by-step instructions for modifying your project, includ
     "Sub-Category": "Indoor Hobbies"
 }
 
-Adding an extra field at the moment won't affect the program at the current moment
