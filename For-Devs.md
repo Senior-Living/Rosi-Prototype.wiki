@@ -146,3 +146,5 @@ This guide provides step-by-step instructions for modifying your project, includ
     "Category": "Solitary",
     "Sub-Category": "Indoor Hobbies"
 }
+
+Adding an extra field at the moment won't affect the program at the current moment
